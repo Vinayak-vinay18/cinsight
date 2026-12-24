@@ -170,6 +170,15 @@ Add component and end-to-end tests
 Split the UI into smaller components
 Upload identifiers from a CSV file
 Filter and search results
+
+## 🚀 Live Demo
+
+
+
+[Open CINsight](https://cinsight-eight.vercel.app)
+
+
+
 Author
 
 Vinayak-vinay18, third-year Computer Science Engineering student.
