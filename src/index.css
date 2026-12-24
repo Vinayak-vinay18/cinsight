@@ -1,0 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+@theme { --font-sans: Geist, system-ui, sans-serif; --color-brand: #9854B5; --color-deep: #754092; --color-navy: #182338; --color-mist: #F8F8FA; --color-line: #E7E5EB; --color-ok: #16865B; --color-bad: #D94848; --color-warn: #D99536; }
+html { scroll-behavior: smooth } section[id] { scroll-margin-top: 5rem }
+body { color: var(--color-navy) }
+:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 2px }
+@utility btn { @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border border-line bg-white px-4 text-sm font-medium hover:border-brand disabled:cursor-not-allowed disabled:opacity-45; }
+@utility wrap { @apply mx-auto max-w-4xl px-4; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto } }
